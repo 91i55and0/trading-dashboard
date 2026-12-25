@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25T05:27:56.546212",
+  "generated_at": "2026-12-25T16:55:17.371493",
   "date": "2026-12-25",
   "files": [
     {
       "path": "data/manifest.json",
       "size": 455,
-      "modified": "2026-12-25T05:27:36.135514"
+      "modified": "2026-12-25T16:55:06.013901"
     },
     {
       "path": "data/news/daily_events.json",
       "size": 42030,
-      "modified": "2026-12-25T05:27:36.135617"
+      "modified": "2026-12-25T16:55:06.013986"
     },
     {
       "path": "data/news/insights.json",
       "size": 177820,
-      "modified": "2026-12-25T05:27:36.135617"
+      "modified": "2026-12-25T16:55:06.013986"
     }
   ]
 }
